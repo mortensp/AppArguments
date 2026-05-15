@@ -3,7 +3,7 @@
   <PropertyGroup>
     <TargetFramework>net9.0.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
-    <Nullable>enablee</Nullable>
+    <Nullable>disable</Nullable>
   </PropertyGroup>
 
 </Project>
