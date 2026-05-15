@@ -6,5 +6,8 @@
     <Nullable>disable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Compile Remove="XXX.cs" />
+  </ItemGroup>
 
 </Project>
